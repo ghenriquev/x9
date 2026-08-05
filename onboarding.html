@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Reprotel Daily Audit</title>
+    <link rel="stylesheet" href="onboarding.css">
+  </head>
+  <body>
+    <main>
+      <p class="eyebrow">REPROTEL · INTERNO</p>
+      <h1>Reuniões Avaliadas</h1>
+      <p class="intro">Entre com sua conta da RAI e confirme como a extensão trata os dados antes de usá-la.</p>
+
+      <section class="card" aria-labelledby="dados-title">
+        <h2 id="dados-title">O que será capturado</h2>
+        <p>Quando você clicar para iniciar, a extensão lê somente as legendas do Google Meet daquela reunião: falas em texto, nomes exibidos, título/ID da reunião e horários.</p>
+        <p>Ela não acessa áudio, vídeo, arquivos, e-mails, calendário ou outras abas. O conteúdo é enviado via conexão segura à RAI para avaliar a Daily e gerar o resultado em Reuniões Avaliadas.</p>
+        <label class="consent"><input id="consent" type="checkbox"> Li e concordo com esse uso para a avaliação interna das Dailies.</label>
+        <a href="https://rai.reprotel.com.br/privacidade#extensao-daily" target="_blank" rel="noreferrer">Ler política de privacidade</a>
+      </section>
+
+      <section class="card" aria-labelledby="acesso-title">
+        <h2 id="acesso-title">Acesso</h2>
+        <p id="status">Carregando status…</p>
+        <button id="sign-in" type="button">Entrar com Google</button>
+        <button id="sign-out" class="secondary" type="button" hidden>Sair</button>
+      </section>
+
+      <p id="feedback" role="status" aria-live="polite"></p>
+      <p class="hint">Após entrar e aceitar, abra uma Daily no Meet e clique no ícone da extensão para iniciar. A captura nunca começa automaticamente.</p>
+    </main>
+    <script src="onboarding.js"></script>
+  </body>
+</html>
