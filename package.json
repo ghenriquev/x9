@@ -1,7 +1,7 @@
 {
   "name": "reprotel-daily-audit",
   "private": true,
-  "version": "10.1.0",
+  "version": "10.1.1",
   "scripts": {
     "check": "node scripts/check.mjs",
     "package": "node scripts/package.mjs"
